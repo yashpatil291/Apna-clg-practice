@@ -1,0 +1,17 @@
+console.log("hello world");
+console.log("yashraj patil");
+console.log("i love js");
+a = 25;
+b = 24;
+let age = 21;
+price = 28848;
+console.log(age);
+x = null;
+console.log(x);
+y = undefined;
+console.log(y);
+radius = 14;
+isfollow = true;
+console.log(isfollow);
+trueage = false;
+console.log(trueage);
