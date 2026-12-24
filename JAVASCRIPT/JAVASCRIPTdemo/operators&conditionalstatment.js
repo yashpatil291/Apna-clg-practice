@@ -84,3 +84,57 @@ console.log(`cond1 and cond2 is = ${!(h == i)}`);
 console.log(`cond1 and cond2 is = ${!(h != i)}`);
 
 // if statment
+
+let age = 24;
+
+if (age >= 18) {
+  console.log(`you can vote`);
+}
+
+const studentresult = {
+  fullname: "yashraj",
+  result: 45,
+};
+
+if (studentresult.result >= 35) {
+  console.log(
+    ` the student ${studentresult.fullname} with marks ${studentresult.result} is pass`,
+  );
+} else {
+  console.log(
+    ` the student ${studentresult.fullname} with marks ${studentresult.result} is fail`,
+  );
+}
+
+const budgetprice = {
+  product: "Laptop",
+  price: 45000,
+};
+if (budgetprice.price <= 30000) {
+  console.log(`the ${budgetprice.product} is in budget we can buy it`);
+} else {
+  console.log(`the ${budgetprice.product} is out of budget we can not buy it`);
+}
+
+let number = 45;
+if (number % 2 === 0) {
+  console.log(`${number}is even`);
+} else {
+  console.log(`${number}is odd`);
+}
+
+// else-if statment
+let mode = "blue";
+let color;
+
+if (mode === "dark") {
+  color = "black";
+} else if (mode === "blue") {
+  color = "blue";
+} else if (mode === "pink") {
+  color = "pink";
+} else {
+  color === "white";
+}
+
+console.log(color);
